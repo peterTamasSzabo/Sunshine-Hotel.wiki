@@ -12,6 +12,10 @@
 
 3. # Create "sunshineDB" with mongoDB Compass UI
 
+4. # Add test DB Data to sunshineDB
+`node db/insertBookingTestData.js`
+`node db/insertRoomTestData`
+
 4. # Run the project in your IDE or
 `node server.js`
 
