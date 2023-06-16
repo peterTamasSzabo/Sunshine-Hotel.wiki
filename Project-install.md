@@ -10,10 +10,12 @@
 2. # Install dependencies
 `npm install`
 
-3. # Run the project in your IDE or
+3. # Create "sunshineDB" with mongoDB Compass UI
+
+4. # Run the project in your IDE or
 `node server.js`
 
-4. Navigate to:
+5. Navigate to:
 http://localhost:3000/frontend
 
 
