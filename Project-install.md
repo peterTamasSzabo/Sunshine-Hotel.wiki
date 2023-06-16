@@ -2,6 +2,7 @@
 * Nodejs
 * NPM
 * MongoDB
+* mongoDB Compass
 
 1. # Checkout source
 `gh repo clone peterTamasSzabo/Sunshine-Hotel`
