@@ -11,6 +11,7 @@
 `npm install`
 
 3. # Create "sunshineDB" with mongoDB Compass UI
+Create collections: "rooms", "bookings"
 
 4. # Add test DB Data to sunshineDB
 `node db/insertBookingTestData.js`
